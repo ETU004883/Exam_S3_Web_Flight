@@ -57,14 +57,14 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
-| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
-| [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
+| [X] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Erasmo | Fait | |
+| [X] | Modèle conceptuel de données (MCD) dessiné | Erasmo | Fait | |
+| [X] | Modèle logique de données (MLD) rédigé | Samuel | Fait | |
+| [X] | Tables de référence : motos, livreurs, dépôts, zones de livraison | Samuel | Fait | |
+| [X] | Distance en km définie par couple (dépôt de départ, zone de livraison) | Erasmo | Fait | |
+| [X] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | Samuel | Fait | |
+| [X] | Table des pannes de moto (date de début, date de fin) | Erasmo| Fait | |
+| [X] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | Samuel | Fait | |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
